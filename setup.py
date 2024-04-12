@@ -50,7 +50,7 @@ package_metadata = {
     "packages": packages,
     "install_requires": [
         "boto",
-        "boto3",
+        "boto3~=1.15.18",  # newer versions are not compatible with the urllib3 version range below        
         "docker",
         "certifi",
         "click~=7.0",
